@@ -1,0 +1,26 @@
+.map-section {
+    background: var(--color-bg-secondary);
+}
+
+.map-container {
+    padding: 0;
+    overflow: hidden;
+}
+
+.map-popup h4 {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-lg);
+    margin-bottom: 0.5rem;
+    color: var(--color-bg-primary);
+}
+
+.map-popup p {
+    font-size: var(--font-size-sm);
+    color: var(--color-bg-secondary);
+}
+
+@media (max-width: 768px) {
+    .map-container {
+        height: 400px;
+    }
+}
